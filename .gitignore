@@ -1,8 +1,32 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vs/
+*.pyproj.user
+*.suo
+*.user
+.vscode/
+.idea/
+
 data/
 *.csv
+*.tsv
+*.parquet
+*.sqlite3
+*.db
 
 checkpoints/
 *.pth
+*.pt
+*.pkl
+*.h5
 
-__pycache__/
-.venv/
+.env
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
